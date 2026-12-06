@@ -1,0 +1,309 @@
+Page 1: Dashboard
+
+The dashboard should be the "mission control" page.
+
+Initial prototype:
+
+Plain Text
+------------------------------------------------
+PERSONAL INFORMATION HUB
+------------------------------------------------
+ 
+Total Sources: 0
+ 
+Articles Collected: 0
+ 
+Story Clusters: 0
+ 
+Archive Size: 0
+ 
+Duplicates Prevented: 0
+ 
+------------------------------------------------
+ 
+Collections
+ 
+[ AI ]
+ 
+[ Cybersecurity ]
+ 
+[ Job Market ]
+ 
+[ Syracuse ]
+ 
+------------------------------------------------
+ 
+Recent Activity
+ 
+No activity yet.
+ 
+Page 2: Collections
+
+Purpose:
+
+"What do I care about?"
+
+Plain Text
+Collections
+------------------------------------------------
+ 
++ New Collection
+ 
+------------------------------------------------
+ 
+AI
+ 
+Priority: High
+ 
+Sources: 0
+ 
+Articles: 0
+ 
+------------------------------------------------
+ 
+Cybersecurity
+ 
+Priority: High
+ 
+Sources: 0
+ 
+Articles: 0
+
+A collection card should be clickable.
+
+When opened:
+
+Plain Text
+AI
+ 
+Description:
+Artificial Intelligence news and research
+ 
+Sources:
+- OpenAI
+- Anthropic
+- HuggingFace
+ 
+Retention Policy:
+Permanent Archive
+Page 3: Sources
+
+This might become one of the most-used screens.
+
+Plain Text
+Sources
+------------------------------------------------
+ 
++ Add Source
+ 
+------------------------------------------------
+ 
+Name Type Status
+------------------------------------------------
+ 
+Ars Technica RSS Active
+ 
+OpenAI Blog RSS Active
+ 
+Dark Reading RSS Active
+ 
+------------------------------------------------
+
+Double click source:
+
+Plain Text
+Source Details
+ 
+Domain:
+arstechnica.com
+ 
+Collection:
+Technology
+ 
+Last Crawl:
+11 minutes ago
+ 
+Articles:
+213
+ 
+Duplicates:
+41
+Page 4: Discovery
+
+This is where new potential sources appear.
+
+Plain Text
+Potential Sources
+ 
+------------------------------------
+ 
+securityweekly.com
+ 
+Trust Score: 87
+ 
+Referenced By: 9 Sources
+ 
+Topic:
+Cybersecurity
+ 
+[Approve]
+[Reject]
+Page 5: Archive
+
+This is the most valuable page long-term.
+
+Search bar at top.
+
+Plain Text
+Search Archive
+ 
+[________________________]
+
+Results:
+
+Plain Text
+Microsoft Copilot Improvements
+ 
+Nov 23, 2026
+ 
+Sources:
+4
+ 
+Story Cluster:
+Yes
+
+Clicking result:
+
+Plain Text
+Title
+ 
+Summary
+ 
+Keywords
+ 
+Sources
+ 
+Related Stories
+ 
+Original Article
+Page 6: Analytics
+
+Think operational intelligence.
+
+Plain Text
+Analytics
+ 
+Sources By Topic
+ 
+Articles By Day
+ 
+Archive Growth
+ 
+Top Sources
+ 
+Duplicate Reduction
+ 
+Story Clusters Created
+Page 7: Settings
+
+Initially simple.
+
+Plain Text
+General
+ 
+Theme
+ 
+Database Location
+ 
+Archive Location
+ 
+Auto Discovery
+ 
+Collection Defaults
+ 
+Retention Defaults
+I Would Add One More Page
+
+A page I don't think we've discussed yet:
+
+Plain Text
+Feed
+
+This might actually become the application's homepage later.
+
+Instead of opening to metrics:
+
+Plain Text
+Dashboard
+
+The user could open directly to:
+
+Plain Text
+Your Intelligence Feed
+
+Example:
+
+Plain Text
+================================================
+ 
+TOP STORIES
+ 
+================================================
+ 
+Microsoft Announces New Copilot Features
+ 
+Relevance Score: 94
+ 
+Sources:
+Reuters
+Verge
+Ars Technica
+ 
+------------------------------------------------
+ 
+Data Engineering Job Postings Rise
+ 
+Relevance Score: 91
+ 
+Sources:
+LinkedIn
+Indeed
+Government Data
+ 
+------------------------------------------------
+
+This is where all the clustering and recommendation work eventually pays off.
+
+For the First Prototype
+
+I'd build only these screens:
+
+Plain Text
+Dashboard
+Collections
+Sources
+Archive
+Settings
+
+Everything else can be added later.
+
+So your very first deliverable becomes:
+
+Plain Text
+PIH.exe
+ 
+✓ Opens
+ 
+✓ Sidebar navigation
+ 
+✓ Dashboard page
+ 
+✓ Collections page
+ 
+✓ Sources page
+ 
+✓ Archive page
+ 
+✓ Settings page
+ 
+✓ Fake sample data
