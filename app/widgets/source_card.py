@@ -2,6 +2,7 @@ from PySide6.QtWidgets import QFrame
 from PySide6.QtWidgets import QLabel
 from PySide6.QtWidgets import QVBoxLayout
 from PySide6.QtCore import Signal
+from PySide6.QtWidgets import QPushButton
 from app.models.source import Source
 
 
@@ -36,3 +37,19 @@ class SourceCard(QFrame):
         layout.addWidget(
             QLabel(f"Status: {source.status}")
         )
+
+        self.edit_requested = Signal(object)
+        self.delete_requested = Signal(object)
+
+        self.edit_button = QPushButton("Edit Source")
+        self.edit_button.clicked.connect(self.request_edit)
+
+        layout.addWidget(
+            self.edit_button
+        )
+
+        def request_edit(self):
+
+            self.edit_requested.emit(
+                self.source
+            )

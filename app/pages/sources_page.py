@@ -50,9 +50,8 @@ class SourcesPage(QWidget):
             source
     )
 
-        card.delete_requested.connect(
-            self.delete_source
-    )
+        card.delete_requested.connect(self.delete_source)
+        card.edit_requested.connect(self.edit_source)
 
         self.layout.insertWidget(
             self.layout.count() - 1,
@@ -98,3 +97,31 @@ class SourcesPage(QWidget):
             self.add_source_card(
                 source
             )
+
+    def edit_source(self,source: Source) -> None:
+
+        dialog = AddSourceDialog(
+            self.app_state,
+            source
+        )
+
+        if not dialog.exec():
+            return
+
+        updated_source = (
+            dialog.get_source_data()
+        )
+
+        index = self.app_state.sources.index(
+            source
+        )
+
+        self.app_state.sources[index] = (
+            updated_source
+        )
+
+        save_sources(
+            self.app_state.sources
+        )
+
+        self.refresh_sources()

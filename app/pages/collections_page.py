@@ -67,6 +67,7 @@ class CollectionsPage(QWidget):
         )
 
         card.delete_requested.connect(self.delete_collection)
+        card.edit_requested.connect(self.edit_collection)
 
         self.layout.insertWidget(
             self.layout.count() - 1,
@@ -193,4 +194,30 @@ class CollectionsPage(QWidget):
         for collection in self.app_state.collections:
             self.add_collection_card(collection)
 
-    
+    def edit_collection(self,collection: Collection) -> None:
+
+        dialog = AddCollectionDialog(
+            collection
+        )
+
+        if not dialog.exec():
+            return
+
+        updated_collection = (
+            dialog.get_collection_data()
+        )
+
+        index = self.app_state.collections.index(
+            collection
+        )
+
+        self.app_state.collections[index] = (
+            updated_collection
+        )
+
+        save_collections(
+            self.app_state.collections
+        )
+
+        self.refresh_collections()
+        

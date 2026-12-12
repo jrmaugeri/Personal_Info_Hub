@@ -15,10 +15,11 @@ from app.state.app_state import AppState
 
 class AddSourceDialog(QDialog):
 
-    def __init__(self, app_state: AppState):
+    def __init__(self, app_state: AppState, source: Source | None = None):
         super().__init__()
 
         self.app_state = app_state
+        self.source = source
         self.setWindowTitle("Add Source")
 
         layout = QVBoxLayout(self)
@@ -26,6 +27,25 @@ class AddSourceDialog(QDialog):
         # Source Name
         layout.addWidget(QLabel("Source Name"))
         self.name_input = QLineEdit()
+        if source:
+
+            self.name_input.setText(
+                source.name
+            )
+
+            self.url_input.setText(
+                source.url
+            )
+
+            self.type_input.setCurrentText(
+                source.source_type
+            )
+
+            self.collection_input.setCurrentText(
+                source.collection.name
+                if hasattr(source.collection, "name")
+                else source.collection
+            )
         layout.addWidget(self.name_input)
 
         # URL

@@ -16,7 +16,7 @@ from app.models.collection import Collection
 
 class AddCollectionDialog(QDialog):
 
-    def __init__(self):
+    def __init__(self,collection: Collection = None):
         super().__init__()
 
         self.setWindowTitle("Create Collection")
@@ -75,6 +75,24 @@ class AddCollectionDialog(QDialog):
         self.save_button.clicked.connect(
             self.accept
         )
+
+        if collection:
+
+            self.name_input.setText(
+                collection.name
+            )
+
+            self.description_input.setPlainText(
+                collection.description
+            )
+
+            self.priority_input.setCurrentText(
+                collection.priority
+            )
+
+            self.color_input.setCurrentText(
+                collection.color
+            )
 
     def get_collection_data(self) -> Collection:
         return Collection(
