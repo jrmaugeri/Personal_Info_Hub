@@ -1,3 +1,6 @@
+from PySide6.QtCore import Qt
+from PySide6.QtGui import QDesktopServices
+from PySide6.QtCore import QUrl
 from PySide6.QtWidgets import (
     QFrame,
     QLabel,
@@ -16,13 +19,14 @@ class ArticleCard(QFrame):
         super().__init__()
 
         self.article = article
-
         layout = QVBoxLayout(self)
 
-        title_label = QLabel(
-            article.title
+        title_label = QLabel()
+        title_label.setText(
+            f'<a href="{article.url}">{article.title}</a>'
         )
 
+        title_label.setOpenExternalLinks(True)
         title_label.setStyleSheet(
             """
             font-size: 16px;

@@ -11,6 +11,7 @@ from app.widgets.source_card import SourceCard
 from app.persistence.data_manager import save_sources
 from app.collectors.collector_manager import CollectorManager
 from app.persistence.data_manager import save_articles
+from app.deduplication.article_deduper import ArticleDeduper
 
 class SourcesPage(QWidget):
 
@@ -158,12 +159,21 @@ class SourcesPage(QWidget):
         source: Source
     ) -> None:
 
-        articles = CollectorManager.collect(
-            source
+        collected_articles = (
+            CollectorManager.collect(
+                source
+            )
+        )
+
+        new_articles = (
+            ArticleDeduper.remove_duplicates(
+                self.app_state.articles,
+                collected_articles
+            )
         )
 
         self.app_state.articles.extend(
-            articles
+            new_articles
         )
 
         save_articles(
@@ -171,5 +181,5 @@ class SourcesPage(QWidget):
         )
 
         print(
-            f"Collected {len(articles)} article(s)"
+            f"Collected {len(new_articles)} new article(s)"
         )

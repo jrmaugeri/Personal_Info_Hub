@@ -3,8 +3,9 @@ from PySide6.QtWidgets import (
     QLabel,
     QLineEdit,
     QVBoxLayout,
-    QWidget
-)
+    QWidget,
+    QScrollArea,
+    QWidget)
 
 from app.widgets.article_card import (
     ArticleCard
@@ -22,7 +23,23 @@ class ArchivePage(QWidget):
         self.app_state = app_state
 
         self.layout = QVBoxLayout(self)
+        self.scroll_area = QScrollArea()
 
+        self.scroll_area.setWidgetResizable(
+            True
+        )
+        self.layout.addWidget(
+            self.scroll_area
+        )
+        self.article_container = QWidget()
+
+        self.article_layout = QVBoxLayout(
+            self.article_container
+        )
+
+        self.scroll_area.setWidget(
+            self.article_container
+        )
         title = QLabel(
             "Archive"
         )
@@ -78,7 +95,7 @@ class ArchivePage(QWidget):
             ):
                 continue
 
-            self.layout.addWidget(
+            self.article_layout.addWidget(
                 ArticleCard(article)
             )
 
@@ -86,7 +103,7 @@ class ArchivePage(QWidget):
 
         if article_count == 0:
 
-            self.layout.addWidget(
+            self.article_layout.addWidget(
                 QLabel(
                     "No Articles Found"
                 )
