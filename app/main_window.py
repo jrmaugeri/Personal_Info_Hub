@@ -32,7 +32,7 @@ class MainWindow(QMainWindow):
 
         # defining pages
         self.page_stack = QStackedWidget()
-        self.feed_page = FeedPage()
+        self.feed_page = FeedPage(self.app_state)
         self.collections_page = CollectionsPage(self.app_state)
         self.sources_page = SourcesPage( self.app_state)
         self.collections_page.sources_changed.connect(

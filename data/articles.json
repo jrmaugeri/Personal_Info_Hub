@@ -1,12 +1,632 @@
 [
     {
-        "title": "Questions Swirl After Off-Duty Border Agent Fatally Shoots Woman",
+        "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+        "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 17:52:09 GMT",
+        "read": false
+    },
+    {
+        "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+        "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 12:31:22 GMT",
+        "read": false
+    },
+    {
+        "title": "Trade wars, real wars and the economics of the G20",
+        "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 15:44:55 GMT",
+        "read": false
+    },
+    {
+        "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+        "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 12:53:07 GMT",
+        "read": false
+    },
+    {
+        "title": "A \u00a322 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+        "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Sun, 13 Dec 2026 00:03:30 GMT",
+        "read": false
+    },
+    {
+        "title": "Should I ask my family to pay towards Christmas dinner?",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 00:01:45 GMT",
+        "read": false
+    },
+    {
+        "title": "Anthropic boss says 'we don't know how' AI models work",
+        "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 04:45:19 GMT",
+        "read": false
+    },
+    {
+        "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+        "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Sun, 13 Dec 2026 00:27:57 GMT",
+        "read": false
+    },
+    {
+        "title": "Palace warning over Andrew bankers' North Korea links",
+        "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Sun, 13 Dec 2026 06:01:25 GMT",
+        "read": false
+    },
+    {
+        "title": "Should India's bank customers be worried about their money?",
+        "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Sun, 13 Dec 2026 23:34:11 GMT",
+        "read": false
+    },
+    {
+        "title": "How to keep your parcels safe from thieves ahead of Christmas",
+        "url": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Sun, 13 Dec 2026 01:30:35 GMT",
+        "read": false
+    },
+    {
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Sat, 12 Dec 2026 11:14:55 GMT",
+        "read": false
+    },
+    {
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 11 Dec 2026 21:49:15 GMT",
+        "read": false
+    },
+    {
+        "title": "UK economy stalls in October but overall growth robust",
+        "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 11 Dec 2026 10:07:51 GMT",
+        "read": false
+    },
+    {
+        "title": "Lego owner set to take over UK theme park giant",
+        "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Sat, 12 Dec 2026 07:25:38 GMT",
+        "read": false
+    },
+    {
+        "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+        "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 11 Dec 2026 13:47:05 GMT",
+        "read": false
+    },
+    {
+        "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
+        "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 11 Dec 2026 00:01:36 GMT",
+        "read": false
+    },
+    {
+        "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+        "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 11 Dec 2026 13:53:36 GMT",
+        "read": false
+    },
+    {
+        "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 11 Dec 2026 11:15:53 GMT",
+        "read": false
+    },
+    {
+        "title": "NHS contract with Palantir to cost three times original estimate",
+        "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "The original estimate was \u00a3163m over five years until 2029, but the NHS now expects to spend \u00a3570m.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 11 Dec 2026 13:44:53 GMT",
+        "read": false
+    },
+    {
+        "title": "More than \u00a39bn lost to Covid fraud still to be recovered, MPs warn",
+        "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 11 Dec 2026 01:34:21 GMT",
+        "read": false
+    },
+    {
+        "title": "What GWR renationalisation means for passengers",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 11 Dec 2026 06:20:05 GMT",
+        "read": false
+    },
+    {
+        "title": "Construction jobs shielded as visa rules tightened further",
+        "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Thu, 10 Dec 2026 19:49:11 GMT",
+        "read": false
+    },
+    {
+        "title": "Who is Time Person of The Year Dario Amodei?",
+        "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 11 Dec 2026 04:44:15 GMT",
+        "read": false
+    },
+    {
+        "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+        "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Thu, 10 Dec 2026 14:17:21 GMT",
+        "read": false
+    },
+    {
+        "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+        "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its  Universal Service Obligation.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Thu, 10 Dec 2026 12:48:14 GMT",
+        "read": false
+    },
+    {
+        "title": "Why packaging is becoming collectable",
+        "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 11 Dec 2026 00:02:31 GMT",
+        "read": false
+    },
+    {
+        "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+        "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Thu, 10 Dec 2026 00:00:10 GMT",
+        "read": false
+    },
+    {
+        "title": "A resurgence for the soap that grows on trees",
+        "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Wed, 09 Dec 2026 00:00:08 GMT",
+        "read": false
+    },
+    {
+        "title": "Why people see totally different social media comments",
+        "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 04 Dec 2026 00:14:54 GMT",
+        "read": false
+    },
+    {
+        "title": "'It used to be against my morals': The young defence entrepreneurs",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Thu, 03 Dec 2026 00:08:05 GMT",
+        "read": false
+    },
+    {
+        "title": "Could hackers take control of your car?",
+        "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Wed, 02 Dec 2026 00:49:42 GMT",
+        "read": false
+    },
+    {
+        "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+        "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 27 Nov 2026 00:02:19 GMT",
+        "read": false
+    },
+    {
+        "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+        "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 30 Nov 2026 00:20:52 GMT",
+        "read": false
+    },
+    {
+        "title": "Guitar wars - the transatlantic battle over the Stratocaster",
+        "url": "https://www.bbc.co.uk/news/articles/cqd01l9x8k48o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "US company Fender is in dispute with a German firm that makes generic versions of its key model.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Thu, 26 Nov 2026 00:01:37 GMT",
+        "read": false
+    },
+    {
+        "title": "Why tiny cars are taking off across Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Wed, 25 Nov 2026 00:34:05 GMT",
+        "read": false
+    },
+    {
+        "title": "I pay \u00a3250 a month for someone else to do my life admin - it's worth it",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Busy mothers on both sides of the Atlantic are paying companies to handle their to-do lists.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Tue, 24 Nov 2026 00:01:04 GMT",
+        "read": false
+    },
+    {
+        "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
+        "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 23 Nov 2026 00:08:00 GMT",
+        "read": false
+    },
+    {
+        "title": "Should AI be judging our credit worthiness?",
+        "url": "https://www.bbc.co.uk/news/articles/c6d94pzk9vleo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Would AI be a good judge of whether you should get a mortgage, car loan or mobile phone contract?",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 20 Nov 2026 07:32:19 GMT",
+        "read": false
+    },
+    {
+        "title": "Would you charge guests for a Christmas meal?",
+        "url": "https://www.bbc.co.uk/news/videos/c52e8yze8477o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Hosting friends and family at Christmas can be expensive. We ask Londoners how they split the costs.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 06:25:50 GMT",
+        "read": false
+    },
+    {
+        "title": "Christmas easier for families in need thanks to donations, charity says",
+        "url": "https://www.bbc.co.uk/news/articles/c6p3exg2kqgzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "A charity in Lancashire says they have collected more than 10,000 Christmas donations for children.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 06:22:02 GMT",
+        "read": false
+    },
+    {
+        "title": "Should I ask my family to pay towards Christmas dinner?",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 00:01:45 GMT",
+        "read": false
+    },
+    {
+        "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+        "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Sun, 13 Dec 2026 07:13:08 GMT",
+        "read": false
+    },
+    {
+        "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+        "url": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Sun, 13 Dec 2026 07:12:23 GMT",
+        "read": false
+    },
+    {
+        "title": "My hometown shows that high streets have to change or die",
+        "url": "https://www.bbc.co.uk/news/articles/crd689de186jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Aberdeen is launching an ambitious bid to revive its struggling centre. Could it offer lessons for other high streets?",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Sun, 27 Sep 2026 23:05:53 GMT",
+        "read": false
+    },
+    {
+        "title": "Europe's car makers are in crisis. Will the threat of war rescue them?",
+        "url": "https://www.bbc.co.uk/news/articles/c6vgyq598k9po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Auto executives across Europe hope rearmament can help them flex their industrial muscles once more.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Fri, 25 Sep 2026 08:31:56 GMT",
+        "read": false
+    },
+    {
+        "title": "Aviation faces hotter, stormier skies \u2013 and passengers might have to accept more disruption",
+        "url": "https://www.bbc.co.uk/news/articles/cm274p8m88lo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Are people going to have to increasingly accept more delays and diversions as the effects of climate change intensify?",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Sat, 05 Sep 2026 23:20:00 GMT",
+        "read": false
+    },
+    {
+        "title": "Why the UK is dithering over what to do about e-scooters",
+        "url": "https://www.bbc.co.uk/news/articles/cn4nvn9w00no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Why is it taking so long for the government to regulate them, and what are the consequences of delay?",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Wed, 22 Jul 2026 23:51:24 GMT",
+        "read": false
+    },
+    {
+        "title": "Why Gen Z are planning for life without a state pension",
+        "url": "https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Many younger people do not believe the state pension will exist when they are older",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Tue, 30 Jun 2026 23:05:19 GMT",
+        "read": false
+    },
+    {
+        "title": "Trade wars, real wars and the economics of the G20",
+        "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 15:44:55 GMT",
+        "read": false
+    },
+    {
+        "title": "What's happening with BP's sell-off in the North Sea?",
+        "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "BP agrees $3.6bn deal to exit North Sea after 60 years. But what could it mean?",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 14:38:35 GMT",
+        "read": false
+    },
+    {
+        "title": "Woman wins a shop rent-free for a year",
+        "url": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Britain's high streets are in big trouble, buffeted by our shift to online shopping and rising costs. Empty shops and big brands on the brink have left many of them shadows of what they used to be. But in towns and cities up and down the land, people are coming together to do something about it and try to breathe new life into the communities they love.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 12:59:11 GMT",
+        "read": false
+    },
+    {
+        "title": "Would you charge guests for a Christmas meal?",
+        "url": "https://www.bbc.co.uk/news/videos/c52e8yze8477o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Hosting friends and family at Christmas can be expensive. We ask Londoners how they split the costs.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 06:25:50 GMT",
+        "read": false
+    },
+    {
+        "title": "The Interview",
+        "url": "https://www.bbc.co.uk/sounds/play/w3ct8kmb?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Business RSS",
+        "summary": "Booking.com CEO Glenn Fogel on how rising costs are reshaping international travel.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 00:30:00 GMT",
+        "read": false
+    },
+    {
+        "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+        "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+        "source": "NYT U.S. RSS",
+        "summary": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 23:06:58 +0000",
+        "read": true
+    },
+    {
+        "title": "Remains of 28 People Are Found in Stolen Moving Truck in California",
+        "url": "https://www.nytimes.com/2026/12/14/us/human-remains-stolen-truck-torrance-california.html",
+        "source": "NYT U.S. RSS",
+        "summary": "The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police said.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 23:10:37 +0000",
+        "read": false
+    },
+    {
+        "title": "Amy Klobuchar, Minnesota\u2019s Governor-Elect, on Leaving the Senate and 2028 Plans",
+        "url": "https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html",
+        "source": "NYT U.S. RSS",
+        "summary": "She\u2019s leaving the Senate just as Democrats claim a big majority.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 23:02:00 +0000",
+        "read": false
+    },
+    {
+        "title": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
+        "url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
+        "source": "NYT U.S. RSS",
+        "summary": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.\u2019s nuclear watchdog agency, at a time when both public figures are raising their international profiles.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 22:41:00 +0000",
+        "read": false
+    },
+    {
+        "title": "As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry",
+        "url": "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html",
+        "source": "NYT U.S. RSS",
+        "summary": "Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio\u2019s office posted a video that seemed to hint at his ambitions.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 23:00:58 +0000",
+        "read": false
+    },
+    {
+        "title": "Golden Trump Statue Greets G20 Dignitaries",
+        "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html",
+        "source": "NYT U.S. RSS",
+        "summary": "The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 21:39:40 +0000",
+        "read": false
+    },
+    {
+        "title": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
+        "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+        "source": "NYT U.S. RSS",
+        "summary": "By throwing out an unorthodox charging document, the judge crippled the department\u2019s effort to pursue James B. Comey, one of President Trump\u2019s most reviled political opponents.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 23:12:38 +0000",
+        "read": false
+    },
+    {
+        "title": "Congress Votes to Legalize Supersonic Flight Over U.S.",
+        "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
+        "source": "NYT U.S. RSS",
+        "summary": "The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 22:03:06 +0000",
+        "read": false
+    },
+    {
+        "title": "Questions Swirl After Off-Duty Federal Border Agent Fatally Shoots Woman",
         "url": "https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html",
         "source": "NYT U.S. RSS",
         "summary": "The altercation, on Friday in San Francisco, was described by the authorities as a \u201croad rage incident.\u201d No arrests have been made.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 19:42:53 +0000",
         "read": false
     },
     {
@@ -16,7 +636,7 @@
         "summary": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 18:07:08 +0000",
         "read": false
     },
     {
@@ -26,7 +646,7 @@
         "summary": "President Trump\u2019s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects\u2019 funding.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 21:22:02 +0000",
         "read": false
     },
     {
@@ -36,7 +656,7 @@
         "summary": "Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world\u2019s economic output.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 17:00:22 +0000",
         "read": false
     },
     {
@@ -46,17 +666,17 @@
         "summary": "President Vladimir V. Putin of Russia is expected to take part in this year\u2019s summit by video link, but the United States, as the host, did not include Ukraine.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 16:30:24 +0000",
         "read": false
     },
     {
-        "title": "Wife of The Killers\u2019 Guitarist Said She Jumped From Window to Escape Burglars",
+        "title": "Wife of Killers\u2019 Guitarist Said She Jumped From Window to Escape Burglars",
         "url": "https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html",
         "source": "NYT U.S. RSS",
         "summary": "Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 22:24:03 +0000",
         "read": false
     },
     {
@@ -66,17 +686,17 @@
         "summary": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 19:14:02 +0000",
         "read": false
     },
     {
-        "title": "Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms",
+        "title": "Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms",
         "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
         "source": "NYT U.S. RSS",
         "summary": "The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 19:18:57 +0000",
         "read": false
     },
     {
@@ -86,17 +706,17 @@
         "summary": "President Trump excluded the only African country that is a member of the group of the world\u2019s leading economic powers. He has feuded with South Africa\u2019s leaders in his second term.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 14:45:38 +0000",
         "read": false
     },
     {
-        "title": "Entire Police Force in Oklahoma Resigns After 70-Year-Old Woman Is Tasered",
+        "title": "Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered",
         "url": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
         "source": "NYT U.S. RSS",
         "summary": "The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 19:24:10 +0000",
         "read": false
     },
     {
@@ -106,8 +726,8 @@
         "summary": "Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she\u2019s trying to salvage her career.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
-        "read": false
+        "published_date": "Mon, 14 Dec 2026 23:27:12 +0000",
+        "read": true
     },
     {
         "title": "Carney Won\u2019t Get a Trade Deal at the G20, but He Will Want to Get Close",
@@ -116,7 +736,7 @@
         "summary": "The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 18:56:40 +0000",
         "read": false
     },
     {
@@ -126,7 +746,7 @@
         "summary": "Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 14:04:20 +0000",
         "read": false
     },
     {
@@ -136,7 +756,7 @@
         "summary": "",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 21:51:27 +0000",
         "read": false
     },
     {
@@ -146,7 +766,7 @@
         "summary": "The world\u2019s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 15:49:10 +0000",
         "read": false
     },
     {
@@ -156,7 +776,7 @@
         "summary": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court\u2019s approval to spare the lives of more than half of them.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 22:31:02 +0000",
         "read": false
     },
     {
@@ -166,7 +786,7 @@
         "summary": "A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 10:03:26 +0000",
         "read": false
     },
     {
@@ -176,7 +796,7 @@
         "summary": "Residents of Doral, which has the nation\u2019s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 13:32:33 +0000",
         "read": false
     },
     {
@@ -186,7 +806,7 @@
         "summary": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another\u2019s homes and on a local college campus as their congregations prepare to rebuild.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 18:08:04 +0000",
         "read": false
     },
     {
@@ -196,7 +816,7 @@
         "summary": "A group of artists and public figures reframed Emmett Till\u2019s story, as efforts to erase or sanitize the legacy of racism in the United States are on the rise.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 13:03:55 +0000",
         "read": false
     },
     {
@@ -206,7 +826,7 @@
         "summary": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 11:54:02 +0000",
         "read": false
     },
     {
@@ -216,7 +836,7 @@
         "summary": "Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 00:49:20 +0000",
         "read": false
     },
     {
@@ -226,557 +846,107 @@
         "summary": "The Bloomington Police identified a suspect on Monday and asked for the public\u2019s help in finding him.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 16:58:41 +0000",
         "read": false
     },
     {
-        "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon\u2019s Graft Claims",
-        "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.",
+        "title": "Shop Last-Minute Holiday Gifts for Movie Lovers, From Retro Collectibles to Modern Tech",
+        "url": "https://www.hollywoodreporter.com/lifestyle/shopping/best-christmas-gifts-for-movie-lovers-2026-holiday-presents-1236743921/",
+        "source": "Hollywood Reporter RSS",
+        "summary": "Between $12 stocking stuffers and $700-plus home upgrades, there's something on this list for every type of cinephile. Learn about promo codes and last-minute shipping details.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 23:19:45 +0000",
+        "read": true
+    },
+    {
+        "title": "From Beard-Grooming Kits to Brain-Teasing Puzzles, Here Are the Best Last-Minute Christmas Gifts for Husbands",
+        "url": "https://www.hollywoodreporter.com/lifestyle/shopping/best-christmas-gifts-for-husbands-2026-prices-shop-online-1236742699/",
+        "source": "Hollywood Reporter RSS",
+        "summary": "Whether you're shopping on a budget or ready to splurge over $400, these picks range from practical stocking stuffers to standout surprises. Get promo codes and last-minute shipping details.",
+        "content": "",
+        "discovered_date": null,
+        "published_date": "Mon, 14 Dec 2026 22:49:17 +0000",
         "read": false
     },
     {
-        "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
-        "url": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.",
+        "title": "\u2018Crystal Lake\u2019 Renewed for Second Season at Peacock",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/crystal-lake-renewed-season-2-peacock-1236776358/",
+        "source": "Hollywood Reporter RSS",
+        "summary": "Which means there will be a sequel to the prequel.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 22:38:51 +0000",
         "read": false
     },
     {
-        "title": "Philadelphia to Host 2028 Democratic National Convention",
-        "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
+        "title": "Tammy Golihew Departing Amazon MGM as Head of Corporate and Series Communications",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/tammy-golihew-departing-amazon-mgm-studios-1236776331/",
+        "source": "Hollywood Reporter RSS",
+        "summary": "Golihew is leaving the studio to \u201cstart a new phase of her career outside the company,\u201d according to an internal memo.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 22:19:25 +0000",
         "read": false
     },
     {
-        "title": "Questions Swirl After Off-Duty Border Agent Fatally Shoots Woman",
-        "url": "https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The altercation, on Friday in San Francisco, was described by the authorities as a \u201croad rage incident.\u201d No arrests have been made.",
+        "title": "Jaime Ray Newman\u2019s Wild Ride to \u2018The Hunting Wives\u2019",
+        "url": "https://www.hollywoodreporter.com/tv/tv-features/jaime-ray-newman-the-hunting-wives-interview-1236776135/",
+        "source": "Hollywood Reporter RSS",
+        "summary": "After two decades in the business, the actress has finally landed herself a hit TV show: \"Stay on the ride and you'll carve out a career for yourself. Even if it takes 90 years like June Squibb.\"",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 21:30:08 +0000",
         "read": false
     },
     {
-        "title": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
-        "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.",
+        "title": "\u2018Star Trek\u2019 Captain Alex Kurtzman Leaving CBS Studios After 15 Years",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/star-trek-alex-kurtzman-leaving-cbs-studios-1236776312/",
+        "source": "Hollywood Reporter RSS",
+        "summary": "Kurtzman has guided the sci-fi franchise in the streaming era.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 21:25:16 +0000",
         "read": false
     },
     {
-        "title": "Trump Uses Misleading Arguments to Push His D.C. Construction Projects",
-        "url": "https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html",
-        "source": "NYT U.S. RSS",
-        "summary": "President Trump\u2019s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects\u2019 funding.",
+        "title": "Gerry Cardinale and RedBird Have Been Snapping Up Millions More Skydance Shares in the Open Market",
+        "url": "https://www.hollywoodreporter.com/business/business-news/gerry-cardinale-redbird-buying-more-skydance-stock-1236776176/",
+        "source": "Hollywood Reporter RSS",
+        "summary": "The investor and his firm have quietly acquired nearly $30 million in Skydance shares over the past month, filings show, on top of the billions they have already poured into the David Ellison-led company.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 21:19:08 +0000",
         "read": false
     },
     {
-        "title": "What Is the G20?",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world\u2019s economic output.",
+        "title": "Alex Okuliar Named Skydance\u2019s Head of Litigation",
+        "url": "https://www.hollywoodreporter.com/business/business-news/alex-okuliar-named-skydances-head-litigation-1236776278/",
+        "source": "Hollywood Reporter RSS",
+        "summary": "The lawyer worked with Skydance legal chief Makan Delrahim at the Justice Department.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 21:15:23 +0000",
         "read": false
     },
     {
-        "title": "Trump Administration Didn\u2019t Invite Zelensky, Ukraine\u2019s President, to G20 Summit",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html",
-        "source": "NYT U.S. RSS",
-        "summary": "President Vladimir V. Putin of Russia is expected to take part in this year\u2019s summit by video link, but the United States, as the host, did not include Ukraine.",
+        "title": "\u2018Survivor 51\u2019 Castaway Blames \u201cSurvivor Paralysis\u201d for Failed Attempt to Shake Up the Game",
+        "url": "https://www.hollywoodreporter.com/tv/tv-features/survivor-51-thien-an-exit-interview-1236773527/",
+        "source": "Hollywood Reporter RSS",
+        "summary": "The latest castaway voted out also reveals a secret alliance, a fake idol they considered playing and a tribal divide viewers never saw.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 21:08:59 +0000",
         "read": false
     },
     {
-        "title": "Wife of The Killers\u2019 Guitarist Said She Jumped From Window to Escape Burglars",
-        "url": "https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.",
+        "title": "\u2018Walking Dead: Dead City\u2019 Not Returning for Season 4 \u2014 But a Negan Spinoff Is in the Works",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/walking-dead-dead-city-no-season-4-negan-spinoff-1236776222/",
+        "source": "Hollywood Reporter RSS",
+        "summary": "The AMC series is ending after three seasons, with Jeffrey Dean Morgan set to lead a new show in development.",
         "content": "",
         "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child",
-        "url": "https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html",
-        "source": "NYT U.S. RSS",
-        "summary": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "A G20 Snub? Trump Leaves South Africa Off the Invite List",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html",
-        "source": "NYT U.S. RSS",
-        "summary": "President Trump excluded the only African country that is a member of the group of the world\u2019s leading economic powers. He has feuded with South Africa\u2019s leaders in his second term.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Entire Police Force in Oklahoma Resigns After 70-Year-Old Woman Is Tasered",
-        "url": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses",
-        "url": "https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she\u2019s trying to salvage her career.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Carney Won\u2019t Get a Trade Deal at the G20, but He Will Want to Get Close",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Here\u2019s the latest.",
-        "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/heres-the-latest",
-        "source": "NYT U.S. RSS",
-        "summary": "",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "What to Know About the G20 Meeting of World Leaders",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The world\u2019s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "California Supreme Court Weighs Newsom Death Row Commutations",
-        "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court\u2019s approval to spare the lives of more than half of them.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.",
-        "url": "https://www.nytimes.com/2026/12/14/us/g20-miami-florida-traffic-disruption.html",
-        "source": "NYT U.S. RSS",
-        "summary": "A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "As G20 Takes Place in Doral, Residents Fear Increased ICE Presence",
-        "url": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Residents of Doral, which has the nation\u2019s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric",
-        "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
-        "source": "NYT U.S. RSS",
-        "summary": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another\u2019s homes and on a local college campus as their congregations prepare to rebuild.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "What If Emmett Till Had Lived? A Museum Project Imagines the Possibilities.",
-        "url": "https://www.nytimes.com/2026/12/14/us/emmett-till-photographs.html",
-        "source": "NYT U.S. RSS",
-        "summary": "A group of artists and public figures reframed Emmett Till\u2019s story, as efforts to erase or sanitize the legacy of racism in the United States are on the rise.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "\u2018Everything Had to Be Montessori\u2019: The Rise of a Hot Toy Trend",
-        "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "\u2018Hate Don\u2019t Win\u2019: Milwaukee Muslims Call for Shift in Political Rhetoric",
-        "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "One Dead in Shooting at Indiana Mall, Police Say",
-        "url": "https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The Bloomington Police identified a suspect on Monday and asked for the public\u2019s help in finding him.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon\u2019s Graft Claims",
-        "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
-        "url": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Philadelphia to Host 2028 Democratic National Convention",
-        "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Questions Swirl After Off-Duty Border Agent Fatally Shoots Woman",
-        "url": "https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The altercation, on Friday in San Francisco, was described by the authorities as a \u201croad rage incident.\u201d No arrests have been made.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
-        "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Trump Uses Misleading Arguments to Push His D.C. Construction Projects",
-        "url": "https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html",
-        "source": "NYT U.S. RSS",
-        "summary": "President Trump\u2019s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects\u2019 funding.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "What Is the G20?",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world\u2019s economic output.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Trump Administration Didn\u2019t Invite Zelensky, Ukraine\u2019s President, to G20 Summit",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html",
-        "source": "NYT U.S. RSS",
-        "summary": "President Vladimir V. Putin of Russia is expected to take part in this year\u2019s summit by video link, but the United States, as the host, did not include Ukraine.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Wife of The Killers\u2019 Guitarist Said She Jumped From Window to Escape Burglars",
-        "url": "https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child",
-        "url": "https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html",
-        "source": "NYT U.S. RSS",
-        "summary": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Justices Decline Challenge to Laws Requiring Ten Commandments in Classrooms",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "A G20 Snub? Trump Leaves South Africa Off the Invite List",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html",
-        "source": "NYT U.S. RSS",
-        "summary": "President Trump excluded the only African country that is a member of the group of the world\u2019s leading economic powers. He has feuded with South Africa\u2019s leaders in his second term.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Entire Police Force in Oklahoma Resigns After 70-Year-Old Woman Is Tasered",
-        "url": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses",
-        "url": "https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she\u2019s trying to salvage her career.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Carney Won\u2019t Get a Trade Deal at the G20, but He Will Want to Get Close",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Here\u2019s the latest.",
-        "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit/heres-the-latest",
-        "source": "NYT U.S. RSS",
-        "summary": "",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "What to Know About the G20 Meeting of World Leaders",
-        "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The world\u2019s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "California Supreme Court Weighs Newsom Death Row Commutations",
-        "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. He needs the high court\u2019s approval to spare the lives of more than half of them.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Miami Knows Traffic Jams. The G20 Might Be the Ultimate Test.",
-        "url": "https://www.nytimes.com/2026/12/14/us/g20-miami-florida-traffic-disruption.html",
-        "source": "NYT U.S. RSS",
-        "summary": "A roughly 70-mile stretch of the Florida Turnpike will close, so diplomats and their entourages can enjoy safe passage between Miami-Dade and Palm Beach Counties.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "As G20 Takes Place in Doral, Residents Fear Increased ICE Presence",
-        "url": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Residents of Doral, which has the nation\u2019s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric",
-        "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
-        "source": "NYT U.S. RSS",
-        "summary": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another\u2019s homes and on a local college campus as their congregations prepare to rebuild.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "What If Emmett Till Had Lived? A Museum Project Imagines the Possibilities.",
-        "url": "https://www.nytimes.com/2026/12/14/us/emmett-till-photographs.html",
-        "source": "NYT U.S. RSS",
-        "summary": "A group of artists and public figures reframed Emmett Till\u2019s story, as efforts to erase or sanitize the legacy of racism in the United States are on the rise.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "\u2018Everything Had to Be Montessori\u2019: The Rise of a Hot Toy Trend",
-        "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "\u2018Hate Don\u2019t Win\u2019: Milwaukee Muslims Call for Shift in Political Rhetoric",
-        "url": "https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "One Dead in Shooting at Indiana Mall, Police Say",
-        "url": "https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The Bloomington Police identified a suspect on Monday and asked for the public\u2019s help in finding him.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon\u2019s Graft Claims",
-        "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Mrs. Mildon, a former lawyer to the president, had accused Richard Grenell, a longtime Trump ally, of siphoning off millions meant for the Kennedy Center.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
-        "url": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
-        "source": "NYT U.S. RSS",
-        "summary": "Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
-        "read": false
-    },
-    {
-        "title": "Philadelphia to Host 2028 Democratic National Convention",
-        "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
-        "source": "NYT U.S. RSS",
-        "summary": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
-        "content": "",
-        "discovered_date": null,
-        "published_date": null,
+        "published_date": "Mon, 14 Dec 2026 21:04:59 +0000",
         "read": false
     }
 ]

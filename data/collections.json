@@ -10,5 +10,17 @@
         "description": "US News sources",
         "priority": "Medium",
         "color": "Blue"
+    },
+    {
+        "name": "Business",
+        "description": "World business news ",
+        "priority": "Medium",
+        "color": "Green"
+    },
+    {
+        "name": "Celebrity",
+        "description": "CELEBRITY NEWS!!!!",
+        "priority": "Low",
+        "color": "Purple"
     }
 ]

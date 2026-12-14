@@ -160,17 +160,21 @@ class SourcesPage(QWidget):
     ) -> None:
 
         collected_articles = (
-            CollectorManager.collect(
+            CollectorManager.collect_source(
                 source
             )
         )
 
-        new_articles = (
-            ArticleDeduper.remove_duplicates(
-                self.app_state.articles,
-                collected_articles
-            )
-        )
+        existing_urls = {
+            article.url
+            for article in self.app_state.articles
+        }
+
+        new_articles = [
+            article
+            for article in collected_articles
+            if article.url not in existing_urls
+        ]
 
         self.app_state.articles.extend(
             new_articles

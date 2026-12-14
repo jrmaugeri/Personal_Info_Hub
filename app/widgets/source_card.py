@@ -45,6 +45,11 @@ class SourceCard(QFrame):
         self.collect_button.clicked.connect(self.request_collect)
         layout.addWidget(self.collect_button)
 
+        # Delete button to trigger the delete_requested signal
+        self.delete_button = QPushButton("Delete Source")
+        self.delete_button.clicked.connect(self.request_delete)
+        layout.addWidget(self.delete_button)
+
     # Request Edit to emit the edit_requested signal with the source as an argument
     def request_edit(self):
         self.edit_requested.emit(
@@ -53,5 +58,9 @@ class SourceCard(QFrame):
     # Request Collect to emit the collect_requested signal with the source as an argument
     def request_collect(self):
         self.collect_requested.emit(
+            self.source
+        )
+    def request_delete(self):
+        self.delete_requested.emit(
             self.source
         )

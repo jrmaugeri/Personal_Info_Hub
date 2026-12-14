@@ -32,8 +32,13 @@ class RSSCollector:
                 summary=entry.get(
                     "summary",
                     ""
-                )
+                ),
+                published_date=entry.get(
+                    "published",
+                    entry.get("updated",""),
+                )            
             )
+                
 
             articles.append(
                 article
