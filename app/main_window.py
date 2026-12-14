@@ -10,6 +10,8 @@ from app.pages.sources_page import SourcesPage
 from app.widgets.sidebar import Sidebar
 from app.pages.feed_page import FeedPage
 from app.state.app_state import AppState
+from app.pages.archive_page import ArchivePage
+from app.widgets.article_card import ArticleCard
 
 class MainWindow(QMainWindow):
 
@@ -36,7 +38,9 @@ class MainWindow(QMainWindow):
         self.collections_page.sources_changed.connect(
             self.sources_page.refresh_sources
         )
-        self.archive_page = ArchivePage()
+        self.archive_page = ArchivePage(
+            self.app_state
+        )
         self.settings_page = SettingsPage()
 
         # adding pages to page stack 

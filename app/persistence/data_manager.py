@@ -3,9 +3,10 @@ import logging
 from pathlib import Path
 from typing import Any, Iterable
 
+from app.models import collection
 from app.models.collection import Collection
 from app.models.source import Source
-
+from app.models.article import Article
 
 DATA_DIR = Path("data")
 
@@ -121,3 +122,58 @@ def load_sources(collections: Iterable[Collection]) -> list[Source]:
             ) from error
 
     return sources
+
+
+
+def save_articles(articles: Iterable[Article]) -> None:
+
+    data = []
+
+    for article in articles:
+
+        data.append(
+            {
+                "title": article.title,
+                "url": article.url,
+                "source": article.source.name,
+                "summary": article.summary,
+                "content": article.content,
+                "discovered_date": article.discovered_date,
+                "published_date": article.published_date,
+                "read": article.read
+            }
+        )
+
+    _write_json(DATA_DIR / "articles.json", data)
+
+
+def load_articles(sources: Iterable[Source]) -> list[Article]:
+    path = DATA_DIR / "articles.json"
+    data = _read_json(path)
+    sources_by_name = {source.name: source for source in sources}
+    articles = []
+
+    for index, item in enumerate(data):
+        source_name = item.get("source")
+        if not isinstance(source_name, str):
+            raise ValueError(
+                f"Article record {index} in {path} must reference a source name."
+            )
+
+        source = sources_by_name.get(source_name)
+        if source is None:
+            raise ValueError(
+                f"Article record {index} in {path} references unknown source "
+                f"{source_name!r}."
+            )
+
+        article_data = {**item, "source": source}
+        try:
+            articles.append(Article(**article_data))
+        except TypeError as error:
+            raise ValueError(
+                f"Invalid article record {index} in {path}: {error}"
+            ) from error
+
+    return articles
+

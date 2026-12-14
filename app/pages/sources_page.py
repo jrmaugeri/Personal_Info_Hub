@@ -9,11 +9,15 @@ from app.models.source import Source
 from app.state.app_state import AppState
 from app.widgets.source_card import SourceCard
 from app.persistence.data_manager import save_sources
+from app.collectors.collector_manager import CollectorManager
+from app.persistence.data_manager import save_articles
 
 class SourcesPage(QWidget):
 
     def __init__(self, app_state: AppState):
+        
         super().__init__()
+        
         self.app_state = app_state
 
         self.layout = QVBoxLayout(self)
@@ -44,19 +48,30 @@ class SourcesPage(QWidget):
             self.app_state.sources.append(source)
             self.add_source_card(source)
 
-    def add_source_card(self,source: Source) -> None:
+    # Add source card to layout and connect signals for edit, delete, and collect actions
+    def add_source_card(
+            self,
+            source: Source
+        ) -> None:
 
-        card = SourceCard(
-            source
-    )
+            card = SourceCard(source)
 
-        card.delete_requested.connect(self.delete_source)
-        card.edit_requested.connect(self.edit_source)
+            card.collect_requested.connect(
+                self.collect_source
+            )
 
-        self.layout.insertWidget(
-            self.layout.count() - 1,
-            card
-    )
+            card.edit_requested.connect(
+                self.edit_source
+            )
+
+            card.delete_requested.connect(
+                self.delete_source
+            )
+
+            self.layout.insertWidget(
+                self.layout.count() - 1,
+                card
+            )
 
     def delete_source(self, source: Source) -> None:
 
@@ -125,3 +140,36 @@ class SourcesPage(QWidget):
         )
 
         self.refresh_sources()
+
+        articles = CollectorManager.collect(
+                self.source
+            )
+
+        self.app_state.articles.extend(
+            articles
+        )
+
+        save_articles(
+            self.app_state.articles
+        )
+
+    def collect_source(
+        self,
+        source: Source
+    ) -> None:
+
+        articles = CollectorManager.collect(
+            source
+        )
+
+        self.app_state.articles.extend(
+            articles
+        )
+
+        save_articles(
+            self.app_state.articles
+        )
+
+        print(
+            f"Collected {len(articles)} article(s)"
+        )

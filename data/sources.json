@@ -5,5 +5,12 @@
         "source_type": "RSS",
         "collection": "Minecraft",
         "status": "Active"
+    },
+    {
+        "name": "NYT U.S. RSS",
+        "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml",
+        "source_type": "RSS",
+        "collection": "U.S. News",
+        "status": "Active"
     }
 ]

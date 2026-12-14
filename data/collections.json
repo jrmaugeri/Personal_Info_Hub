@@ -4,5 +4,11 @@
         "description": "Minecraft related information",
         "priority": "Low",
         "color": "Green"
+    },
+    {
+        "name": "U.S. News",
+        "description": "US News sources",
+        "priority": "Medium",
+        "color": "Blue"
     }
 ]
